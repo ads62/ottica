@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Oficina dos Óculos | Ótica na Boa Vista, Recife</title>
+<meta name="description" content="Ótica na Av. Manoel Borba, Boa Vista, Recife. Armações de acetato, metal e sem aro para provar na loja. Telefone (81) 3032-2001.">
+<meta name="theme-color" content="#FA4F23">
+<meta property="og:title" content="Oficina dos Óculos | Boa Vista, Recife">
+<meta property="og:description" content="Armações de acetato, metal e sem aro para provar na Av. Manoel Borba.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/icone.png">
+<link rel="preload" href="assets/acetato-trio.webp" as="image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Optician","name":"Oficina dos Óculos","telephone":"+55-81-3032-2001","address":{"@type":"PostalAddress","streetAddress":"Av. Manoel Borba, 491, loja 03","addressLocality":"Recife","addressRegion":"PE","postalCode":"50070-045","addressCountry":"BR"},"sameAs":["https://www.instagram.com/oticaoficinadosoculos/"]}</script>
+<style>
+@font-face{font-family:Aleo;src:url(assets/aleo-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Aleo;src:url(assets/aleo-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Aleo;src:url(assets/aleo-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Figtree;src:url(assets/figtree-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Figtree;src:url(assets/figtree-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:DMm;src:url(assets/dm-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:DMm;src:url(assets/dm-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--laranja:#FA4F23;--tinta:#2A0C0E;--vinho:#4E121C;--papel:#FBF5EF;--madeira:#E9D6C1;--linha:rgba(42,12,14,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif;background:var(--papel);color:var(--tinta);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+.escuro :focus-visible,.hero :focus-visible{outline-color:#fff}
+h1,h2,h3{font-family:Aleo,Georgia,serif;font-weight:700;line-height:1.06;letter-spacing:-.012em;text-wrap:balance}
+h2{font-size:clamp(2.1rem,5.2vw,4.4rem)}
+p{text-wrap:pretty}
+.mono{font-family:DMm,ui-monospace,monospace;font-size:.82rem;letter-spacing:.02em}
+.pular{position:absolute;left:-999px}.pular:focus{left:1rem;top:1rem;z-index:99;background:#fff;padding:.6rem 1rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;min-height:52px;padding:0 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor;transition:transform .2s,background-color .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn.cheio{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.btn.cheio:hover{background:var(--vinho)}
+.btn.claro{background:#fff;border-color:#fff;color:var(--tinta)}
+
+header{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem clamp(1rem,4vw,3rem);transition:background-color .3s,box-shadow .3s}
+header .marca{position:relative;width:132px;height:51px;flex:none}
+header .marca img{position:absolute;inset:0;width:100%;transition:opacity .3s}
+header .marca img+img{opacity:0}
+header nav{display:flex;gap:clamp(.9rem,2.5vw,2.2rem);align-items:center;color:#fff;font-weight:600;font-size:.95rem;transition:color .3s}
+header nav a{text-decoration:none;padding:.5rem 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .25s}
+header nav a:hover{background-size:100% 2px}
+header.solido{background:var(--papel);box-shadow:0 1px 0 var(--linha)}
+header.solido nav{color:var(--tinta)}
+header.solido .marca img{opacity:0}header.solido .marca img+img{opacity:1}
+header.sobre-foto{background:var(--laranja)}
+@media(max-width:700px){header nav a:not(.ficar){display:none}header .marca{width:112px;height:43px}}
+
+/* abertura */
+.hero{height:460vh;position:relative;background:var(--laranja)}
+.palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.passo{position:absolute;left:0;right:0;bottom:clamp(1.4rem,6vh,4rem);
+ padding:0 1.25rem;text-align:center;color:#fff;opacity:0;visibility:hidden}
+.passo h1,.passo h2{font-size:clamp(1.9rem,min(5vw,7.2vh),4.2rem);max-width:19ch;margin:0 auto}
+.passo p{color:var(--tinta);font-weight:600;margin-top:.7rem}
+.passo .ref{display:inline-block;margin-top:.8rem;color:var(--tinta);border-top:1px solid var(--tinta);padding-top:.35rem}
+.passo.um{opacity:1;visibility:visible}
+@media(max-aspect-ratio:1/1){.passo{bottom:14vh}}
+.fim{position:absolute;top:0;bottom:0;left:0;width:45%;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(1.5rem,4vw,4.5rem);color:#fff;opacity:0;visibility:hidden}
+.fim h2{font-size:clamp(2rem,min(4.4vw,8vh),4.4rem)}
+.fim p{margin:1.1rem 0 1.8rem;max-width:34ch}
+.acoes{display:flex;flex-wrap:wrap;gap:.8rem}
+@media(max-aspect-ratio:1/1){
+ .fim{width:100%;top:auto;padding:6rem 1.25rem 5.6rem;background:linear-gradient(transparent,rgba(42,12,14,.88) 35%,var(--tinta))}
+ .fim p{margin:.8rem 0 1.1rem}
+}
+
+/* fio da logo */
+.fio{display:block;width:100%;height:64px;overflow:visible}
+.fio path{fill:none;stroke:var(--laranja);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s cubic-bezier(.3,.6,.2,1)}
+.fio.vis path{stroke-dashoffset:0}
+
+section{position:relative}
+.miolo{width:min(1240px,100% - 2.5rem);margin-inline:auto}
+
+/* medidas */
+.medidas{padding:clamp(3rem,8vw,7rem) 0}
+.topo{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1rem,5vw,5rem);align-items:end;margin-bottom:clamp(2rem,4vw,3.5rem)}
+.bancada{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--tinta)}
+.foto-modelo{position:relative;min-height:420px;background:var(--madeira);overflow:hidden}
+.foto-modelo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .45s,transform .9s}
+.foto-modelo img.on{opacity:1;transform:none}
+.foto-modelo img.z.on{transform:scale(1.7)}
+.desenho{border-left:1px solid var(--tinta);display:flex;flex-direction:column;background-image:linear-gradient(var(--linha) 1px,transparent 1px),linear-gradient(90deg,var(--linha) 1px,transparent 1px);background-size:28px 28px;background-color:#fffdfa}
+.modelos{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--tinta);background:var(--papel)}
+.modelos button{font:500 .84rem/1.3 DMm,monospace;background:none;border:0;border-right:1px solid var(--tinta);padding:.8rem .4rem;cursor:pointer;color:var(--tinta);min-height:60px}
+.modelos button:last-child{border-right:0}
+.modelos button small{display:block;font:400 .82rem Figtree,sans-serif}
+.modelos button[aria-pressed=true]{background:var(--tinta);color:#fff}
+.desenho svg{width:100%;height:auto;padding:1.2rem;flex:1}
+.arm{fill:none;stroke:var(--tinta);stroke-linejoin:round;stroke-linecap:round;transition:d .5s,stroke-width .4s}
+.cota{stroke:var(--tinta);stroke-width:1.2;fill:none;opacity:.45;transition:opacity .3s,stroke .3s}
+.cota-t{font:500 17px DMm,monospace;fill:var(--tinta);opacity:.55;transition:opacity .3s,fill .3s}
+.g-cota.on .cota{opacity:1;stroke:var(--laranja);stroke-width:3}
+.g-cota.on .cota-t{opacity:1;fill:#B5300C}
+.leitura{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--tinta);background:var(--papel)}
+.leitura button{background:none;border:0;border-right:1px solid var(--tinta);cursor:pointer;padding:.8rem;color:var(--tinta);font:400 .9rem Figtree,sans-serif;text-align:left}
+.leitura button:last-child{border-right:0}
+.leitura b{display:block;font:500 clamp(1.7rem,4vw,2.8rem)/1.1 DMm,monospace}
+.leitura button[aria-pressed=true]{background:var(--laranja)}
+.explica{padding:1rem 1.1rem;border-top:1px solid var(--tinta);background:var(--papel);min-height:5.4rem}
+.dica{display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:space-between;align-items:center;margin-top:1.6rem}
+.dica p{max-width:58ch}
+@media(max-width:860px){.topo,.bancada{grid-template-columns:1fr}.foto-modelo{min-height:0;aspect-ratio:4/4}.desenho{border-left:0;border-top:1px solid var(--tinta)}.modelos{grid-template-columns:repeat(2,1fr)}.modelos button:nth-child(2){border-right:0}.modelos button:nth-child(-n+2){border-bottom:1px solid var(--tinta)}.desenho svg{padding:.6rem}.cota-t{font-size:23px}}
+
+/* materiais */
+.faixa{height:min(88vh,760px);overflow:hidden;position:relative}
+.faixa img{position:absolute;left:0;width:100%;height:130%;top:-15%;object-fit:cover;object-position:50% 52%;will-change:transform}
+.faixa .legenda{position:absolute;left:0;bottom:0;background:var(--papel);padding:1.6rem clamp(1.25rem,4vw,3rem) 0 clamp(1.25rem,4vw,3rem);max-width:min(560px,92%)}
+.cores{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;padding:.9rem 0 0}
+.cores span{display:flex;align-items:center;gap:.45rem}
+.cores i{width:18px;height:18px;border-radius:50%;background:#111}
+.outros{display:grid;grid-template-columns:repeat(12,1fr);gap:0 1.5rem;padding:clamp(3.5rem,9vw,8rem) 0;align-items:start}
+.outros figure.a{grid-column:1/6}
+.outros .t1{grid-column:7/12;align-self:center}
+.outros .t2{grid-column:2/6;align-self:center;margin-top:clamp(2rem,6vw,5rem)}
+.outros figure.b{grid-column:7/13;margin-top:clamp(2rem,6vw,5rem)}
+.outros figure img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.outros figure.a img{border-radius:999px 999px 0 0}
+.outros h3{font-size:clamp(1.8rem,3.4vw,2.9rem);margin-bottom:.9rem}
+figcaption{padding-top:.6rem}
+@media(max-width:760px){.outros{display:block}.outros .t1,.outros .t2{margin:1.5rem 0 0}.outros figure.b{margin-top:3.5rem}}
+
+/* avaliações */
+.vozes{background:var(--vinho);color:#fff;padding:clamp(4rem,9vw,8rem) 0}
+.vozes .miolo{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(2rem,6vw,6rem)}
+.nota{margin-bottom:1.5rem;font:700 clamp(6rem,15vw,12.5rem)/.9 Aleo,serif;color:var(--laranja);letter-spacing:-.04em}
+.vozes blockquote{border-top:1px solid rgba(255,255,255,.3);padding:1.6rem 0}
+.vozes blockquote p{font:400 italic clamp(1.35rem,2.5vw,2.1rem)/1.3 Aleo,serif}
+.vozes cite{display:block;margin-top:.7rem;font-style:normal;color:#F3CDBF}
+@media(max-width:800px){.vozes .miolo{grid-template-columns:1fr}}
+
+/* visita */
+.visita{background:var(--laranja);display:grid;grid-template-columns:1fr 1fr;min-height:80vh}
+.visita .txt{padding:clamp(3.5rem,7vw,7rem) clamp(1.25rem,5vw,5rem)}
+.visita h2{color:#fff}
+.visita dl{margin:2rem 0}
+.visita dl div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;border-top:1px solid var(--tinta);padding:1rem 0}
+.visita dt{font:500 .85rem/1.9 DMm,monospace}
+.visita dd{font-weight:600}
+.visita .levar{margin:2rem 0 0;max-width:46ch}
+.visita figure{position:relative;min-height:380px}
+.visita figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.visita{grid-template-columns:1fr}.visita figure{aspect-ratio:1;min-height:0}.visita dl div{grid-template-columns:1fr;gap:.2rem}}
+
+footer{background:var(--papel);padding:3rem 0 2rem}
+footer .miolo{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;justify-content:space-between;align-items:end}
+footer img{width:170px}
+footer address{font-style:normal}
+.ads{width:100%;border-top:1px solid var(--linha);padding-top:1rem;font-size:.74rem;opacity:.7;text-align:right}
+
+.barra{display:none}
+@media(max-width:700px){
+ .barra{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:.7rem;right:.7rem;bottom:calc(.7rem + env(safe-area-inset-bottom));z-index:40;background:var(--tinta);color:#fff;border-radius:999px;transform:translateY(160%);transition:transform .35s}
+ .barra.on{transform:none}
+ .barra a{text-align:center;padding:.95rem 0;font-weight:600;text-decoration:none}
+ .barra a+a{border-left:1px solid rgba(255,255,255,.25)}
+ footer{padding-bottom:6rem}
+}
+
+/* sem movimento ou sem script: abertura estática */
+.estatico .hero{height:auto}
+.estatico .palco{position:relative;height:auto;overflow:visible;padding-top:96px}
+.estatico canvas{display:none}
+.estatico .passo{position:static;opacity:1;visibility:visible;padding:2rem 1.25rem}
+.estatico .passo.dois,.estatico .passo.tres{display:none}
+.estatico .fim{position:static;width:100%;opacity:1;visibility:visible;padding:2.5rem 1.25rem 3rem;background:var(--tinta)}
+.estatica-img{display:none}
+.estatico .estatica-img{display:block;width:100%;height:min(60vh,520px);object-fit:cover}
+.estatico .fio path{stroke-dashoffset:0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<script>if(matchMedia('(prefers-reduced-motion: reduce)').matches||innerHeight<430)document.documentElement.classList.add('estatico')</script>
+<noscript><style>.hero{height:auto!important}.palco{position:relative!important;height:auto!important;padding-top:96px}canvas{display:none}.passo{position:static!important;opacity:1!important;visibility:visible!important;padding:2rem 1.25rem}.fim{position:static!important;width:100%!important;opacity:1!important;visibility:visible!important;background:#2A0C0E;padding:2rem 1.25rem!important}.estatica-img{display:block!important;width:100%}.fio path{stroke-dashoffset:0!important}</style></noscript>
+<a class="pular" href="#medidas">Pular a abertura</a>
+
+<header id="topo-site">
+ <a class="marca" href="#inicio" aria-label="Oficina dos Óculos, início"><img src="assets/logo-branco.png" alt=""><img src="assets/logo-laranja.png" alt=""></a>
+ <nav aria-label="Principal">
+  <a href="#medidas">Medidas</a><a href="#armacoes">Armações</a><a href="#avaliacoes">Avaliações</a><a class="ficar" href="#visita">Onde fica</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="palco">
+  <canvas aria-hidden="true"></canvas>
+  <img class="estatica-img" src="assets/acetato-trio.webp" alt="Três armações de acetato nas cores vinho, tartaruga e preto sobre a bancada">
+  <div class="passo um">
+   <h1>Na Boa Vista, óculos se escolhe provando.</h1>
+   <p>Ótica na Av. Manoel Borba. Role e olhe de perto.</p>
+  </div>
+  <div class="passo dois">
+   <h2>Metal fino: o aro vira um risco no rosto.</h2>
+   <span class="ref mono">BK428pro 53□18-140 C10</span>
+  </div>
+  <div class="passo tres">
+   <h2>Sem aro. Só lente, ponte e haste.</h2>
+   <span class="ref mono">BK90043 54□18-140</span>
+  </div>
+  <div class="fim escuro">
+   <h2>Prove, olhe no espelho, leve a sua.</h2>
+   <p>Passe na loja com a sua receita, ou ligue antes para tirar dúvidas.</p>
+   <div class="acoes"><a class="btn claro" data-mapa>Como chegar</a><a class="btn" href="tel:+558130322001">Ligar (81) 3032-2001</a></div>
+  </div>
+ </div>
+</section>
+
+<svg class="fio" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M-10 30C140 30 190 6 330 12S520 56 660 46 860 4 990 14s150 22 220 8"/></svg>
+
+<section class="medidas" id="medidas">
+ <div class="miolo">
+  <div class="topo">
+   <h2>Os três números dentro da sua armação.</h2>
+   <p>Eles dizem o tamanho dos óculos. Escolha um dos modelos fotografados na loja e toque em cada número para ver o que ele mede.</p>
+  </div>
+  <div class="bancada">
+   <div class="foto-modelo">
+    <img class="on" src="assets/acetato-trio.webp" alt="Modelo BK80047 em acetato, três cores" loading="lazy">
+    <img src="assets/metal.webp" alt="Modelo BK428pro em metal vinho e dourado" loading="lazy">
+    <img class="z" src="assets/metal.webp" style="transform-origin:20% 8%" alt="Modelo BK379 em metal rosado, no alto da foto" loading="lazy">
+    <img src="assets/sem-aro.webp" alt="Modelo BK90043 sem aro, seguro nas mãos" loading="lazy">
+   </div>
+   <div class="desenho">
+    <div class="modelos" role="group" aria-label="Modelo">
+     <button aria-pressed="true">BK80047<small>acetato</small></button>
+     <button aria-pressed="false">BK428pro<small>metal gatinho</small></button>
+     <button aria-pressed="false">BK379<small>metal redondo</small></button>
+     <button aria-pressed="false">BK90043<small>sem aro</small></button>
+    </div>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Desenho técnico da armação com as três medidas">
+     <path class="arm" id="le" /><path class="arm" id="ld" />
+     <path class="arm" id="ponte" /><path class="arm" id="pontas"/>
+     <g class="g-cota on" data-c="0"><path class="cota" d="M62 190V220M262 190V220M62 212H262"/><text class="cota-t" x="162" y="240" text-anchor="middle" id="t0">51 mm</text></g>
+     <g class="g-cota" data-c="1"><path class="cota" d="M262 48V90M338 48V90M262 56H338"/><text class="cota-t" x="300" y="40" text-anchor="middle" id="t1">18 mm</text></g>
+     <g class="g-cota" data-c="2"><path class="arm" stroke-width="7" d="M70 285H462c30 0 40 12 68 38"/><path class="cota" d="M70 255V277M530 255V313M70 263H530"/><text class="cota-t" x="300" y="319" text-anchor="middle" id="t2">140 mm</text></g>
+    </svg>
+    <div class="leitura" role="group" aria-label="Medida">
+     <button aria-pressed="true"><b id="n0">51</b>lente</button>
+     <button aria-pressed="false"><b id="n1">18</b>ponte</button>
+     <button aria-pressed="false"><b id="n2">140</b>haste</button>
+    </div>
+    <p class="explica" aria-live="polite"></p>
+   </div>
+  </div>
+  <div class="dica">
+   <p><strong>Já tem um óculos que veste bem?</strong> Olhe por dentro da haste, anote os três números e leve para a loja. Eles ajudam a começar a prova pelo tamanho certo.</p>
+   <a class="btn cheio" href="tel:+558130322001">Perguntar por um modelo</a>
+  </div>
+ </div>
+</section>
+
+<section id="armacoes">
+ <div class="faixa">
+  <img src="assets/acetato-haste.webp" alt="Detalhe das hastes de armações de acetato preta, vinho e tartaruga, com friso metálico" loading="lazy">
+  <div class="legenda">
+   <h2>Acetato, para quem quer que o óculos apareça.</h2>
+   <div class="cores"><span><i></i>Preto</span><span><i style="background:#58141F"></i>Vinho</span><span><i style="background:radial-gradient(circle at 35% 35%,#C77A24 0 22%,#3A1B0A 55%)"></i>Tartaruga</span></div>
+  </div>
+ </div>
+ <div class="miolo outros">
+  <figure class="a"><img src="assets/metal.webp" alt="Armações de metal com ponte dourada sobre a madeira" loading="lazy"></figure>
+  <div class="t1"><h3>Metal</h3><p>Aro fino, ponte dourada e plaquetas apoiadas no nariz, que podem ser reguladas no rosto. Há desenho redondo e de ponta levantada, o gatinho.</p></div>
+  <div class="t2"><h3>Sem aro</h3><p>A haste e a ponte são presas direto na lente. É a opção para quem quer enxergar bem sem mudar o desenho do rosto. Pergunte na loja quais lentes combinam com esse tipo de montagem.</p></div>
+  <figure class="b"><img src="assets/retrato.webp" style="object-position:50% 15%" alt="Mulher usando armação sem aro com detalhes dourados diante das prateleiras da ótica" loading="lazy"><figcaption class="mono">Sem aro no rosto, com haste dourada</figcaption></figure>
+ </div>
+</section>
+
+<section class="vozes escuro" id="avaliacoes">
+ <div class="miolo">
+  <div>
+   <p class="nota">4,7</p>
+   <p>de 5 no Google, em 100 avaliações.<br><span class="mono">Consulta em dezembro de 2026</span></p>
+  </div>
+  <div>
+   <h2 style="margin-bottom:2rem">O que os clientes citam: preço e atendimento.</h2>
+   <blockquote><p>“Vendedora nota 10 excelente atendimento top demais”</p><cite>Avaliação no Google, sobre a vendedora Gessica</cite></blockquote>
+   <blockquote><p>“Ótimo atendimento, e ótimo preço”</p><cite>Avaliação no Google</cite></blockquote>
+   <blockquote><p>“Produtos de primeira qualidade, atendimento diferenciado da vendedora Brenda”</p><cite>cintia Balbino, no Google</cite></blockquote>
+   <blockquote><p>“todos da unidade da Boa Vista muito atenciosos”</p><cite>Avaliação no Google</cite></blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="visita" id="visita">
+ <div class="txt">
+  <h2>Av. Manoel Borba, Boa Vista.</h2>
+  <dl>
+   <div><dt>Endereço</dt><dd>Av. Manoel Borba, 491, loja 03<br>Boa Vista, Recife, PE, 50070-045</dd></div>
+   <div><dt>Telefone</dt><dd><a href="tel:+558130322001">(81) 3032-2001</a></dd></div>
+   <div><dt>Horário</dt><dd>Segunda, a partir das 8h. Para os outros dias, ligue antes.</dd></div>
+   <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/oticaoficinadosoculos/" target="_blank" rel="noopener">@oticaoficinadosoculos</a></dd></div>
+  </dl>
+  <div class="acoes"><a class="btn cheio" data-mapa>Abrir rota no mapa</a><a class="btn" id="zap" hidden>Chamar no WhatsApp</a></div>
+  <p class="levar"><strong>Vai fazer óculos de grau?</strong> Leve a receita e, se tiver, o óculos que usa hoje.</p>
+ </div>
+ <figure><img src="assets/sacola.webp" alt="Sacola laranja da Oficina dos Óculos com uma armação vinho pendurada" loading="lazy"></figure>
+</section>
+</main>
+
+<footer>
+ <div class="miolo">
+  <img src="assets/logo-laranja.png" alt="Oficina dos Óculos Óticas" width="170" height="65">
+  <address>Av. Manoel Borba, 491, loja 03, Boa Vista, Recife<br>(81) 3032-2001</address>
+  <p class="ads">ADS — Agência Digital &amp; Sites</p>
+ </div>
+</footer>
+<nav class="barra" aria-label="Contato rápido"><a href="tel:+558130322001">Ligar</a><a data-mapa>Como chegar</a></nav>
+
+<script>
+(()=>{
+// Quando a loja confirmar o WhatsApp, preencha com 55 + DDD + número (só dígitos).
+const WHATSAPP='';
+const MAPA='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('W4R6+42 Boa Vista, Recife - PE');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('[data-mapa]').forEach(a=>{a.href=MAPA;a.target='_blank';a.rel='noopener'});
+if(WHATSAPP){const z=$('#zap');z.hidden=false;z.href='https://wa.me/'+WHATSAPP;z.target='_blank';z.rel='noopener'}
+
+/* leitor de medidas */
+const M=[
+ {n:[51,18,140],w:13,le:'M62 135C62 88 108 72 165 74C226 76 262 96 262 132C262 176 218 194 162 194C102 194 62 178 62 135Z',pl:''},
+ {n:[53,18,140],w:5,le:'M62 74C100 90 150 76 192 80C240 86 262 108 262 138C262 180 214 198 166 196C108 194 78 168 70 120Z',pl:'M270 134q-6 18 6 30M330 134q6 18-6 30'},
+ {n:[54,17,143],w:5,le:'M62 136C62 92 106 70 162 70S262 94 262 134S220 200 162 200S62 180 62 136Z',pl:'M270 134q-6 18 6 30M330 134q6 18-6 30'},
+ {n:[54,18,140],w:2,le:'M62 100L100 80H236L262 108L248 168L206 192H110L72 160Z',pl:'M270 132q-6 18 6 30M330 132q6 18-6 30'}
+];
+const espelho=d=>{let i=0;return d.replace(/([MCSLHVZ])([^MCSLHVZ]*)/g,(_,c,a)=>{const v=(a.match(/-?\d+(\.\d+)?/g)||[]).map(Number);
+ if(c==='H')return 'H'+v.map(x=>600-x);if(c==='V'||c==='Z')return c+v;return c+v.map((x,k)=>k%2?x:600-x).join(' ')})};
+const TXT=[n=>`<b>${n} mm</b> é a largura de cada lente, de um lado ao outro.`,n=>`<b>${n} mm</b> é a ponte, o espaço entre as duas lentes, em cima do nariz.`,n=>`<b>${n} mm</b> é o comprimento da haste, da dobradiça até a ponta atrás da orelha.`];
+let mod=0,med=0;
+function pinta(){const m=M[mod];
+ $('#le').setAttribute('d',m.le);$('#ld').setAttribute('d',espelho(m.le));
+ $('#le').style.strokeWidth=$('#ld').style.strokeWidth=m.w;
+ $('#ponte').setAttribute('d','M260 116Q300 88 340 116');$('#ponte').style.strokeWidth=Math.max(4,m.w*.7);
+ $('#pontas').setAttribute('d','M63 112L38 108M537 112L562 108'+m.pl);$('#pontas').style.strokeWidth=Math.max(3,m.w*.6);
+ m.n.forEach((v,i)=>{$('#n'+i).textContent=v;$('#t'+i).textContent=v+' mm'});
+ $('.explica').innerHTML=TXT[med](m.n[med]);
+ $$('.modelos button').forEach((b,i)=>b.setAttribute('aria-pressed',i===mod));
+ $$('.leitura button').forEach((b,i)=>b.setAttribute('aria-pressed',i===med));
+ $$('.g-cota').forEach((g,i)=>g.classList.toggle('on',i===med));
+ $$('.foto-modelo img').forEach((g,i)=>g.classList.toggle('on',i===mod));
+}
+$$('.modelos button').forEach((b,i)=>b.onclick=()=>{mod=i;pinta()});
+$$('.leitura button').forEach((b,i)=>b.onclick=()=>{med=i;pinta()});
+pinta();
+
+/* abertura: o mundo visto pelas duas lentes da logo */
+const estatico=document.documentElement.classList.contains('estatico');
+const hero=$('.hero'),cv=$('canvas'),cx=cv.getContext('2d');
+const img=n=>{const i=new Image();i.onload=()=>{ultimo=-1;pede()};i.src='assets/'+n+'.webp';return i};
+let ultimo=-1,W=0,H=0,alvo=0,p=0,rodando=false,entrada=estatico?1:0,t0=null;
+const F=estatico?null:{a:img('acetato-trio'),b:img('metal'),c:img('sem-aro'),r:img('retrato')};
+// foco [x,y,zoom] de cada lente: a esquerda mostra a peça, a direita aproxima o detalhe
+const FOCO={a:[[.4,.52,1.15],[.7,.57,2.6]],b:[[.4,.48,1.15],[.52,.55,2.4]],c:[[.38,.28,1.35],[.66,.62,1.6]]};
+const lim=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),suave=t=>t*t*(3-2*t),faixa=(a,b)=>suave(lim((p-a)/(b-a)));
+function cobre(i,x,y,w,h,fx,fy,z=1){if(!i.naturalWidth){cx.fillStyle='#E9D6C1';cx.fillRect(x,y,w,h);return}
+ const s=Math.max(w/i.naturalWidth,h/i.naturalHeight)*z,sw=w/s,sh=h/s;
+ cx.drawImage(i,lim(i.naturalWidth*fx-sw/2,0,i.naturalWidth-sw),lim(i.naturalHeight*fy-sh/2,0,i.naturalHeight-sh),sw,sh,x,y,w,h)}
+function mede(){const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);ultimo=-1}
+function desenha(){
+ const alto=H>W,r0=alto?Math.min(W*.222,H*.16):Math.min(W*.17,H*.235),cy=H*(alto?.43:.4);
+ const g=faixa(.7,.86),r=r0+(Math.hypot(W,H)-r0)*g*g,xs=[W/2-r0*1.1,W/2+r0*1.1];
+ cx.fillStyle='#FA4F23';cx.fillRect(0,0,W,H);
+ const lente=i=>{cx.moveTo(xs[i]+r,cy);cx.arc(xs[i],cy,r,0,7)};
+ const camada=k=>{
+  if(k==='r'){cx.save();cx.beginPath();lente(0);lente(1);cx.clip();
+   // a foto nasce do tamanho das lentes e se acomoda na tela enquanto elas crescem
+   const x0=Math.max(0,xs[0]-r),y0=Math.max(0,cy-r),x1=Math.min(W,xs[1]+r),y1=Math.min(H,cy+r),m=(a,b)=>a+(b-a)*g;
+   cx.fillStyle='#4E121C';cx.fillRect(0,0,W,H);
+   if(alto)cobre(F.r,x0,y0,x1-x0,y1-y0,.45,.2+.08*(1-g),1.02);
+   else cobre(F.r,m(x0,W*.45),y0,m(x1-x0,W*.55),y1-y0,.45,.26,1.02);
+   cx.restore();return}
+  for(let i=0;i<2;i++){cx.save();cx.beginPath();lente(i);cx.clip();const f=FOCO[k][i];
+   cobre(F[k],xs[i]-r0,cy-r0,r0*2,r0*2,f[0],f[1],f[2]*(1+p*.18));cx.restore()}
+ };
+ const trocas=[['a','b',.2,.26],['b','c',.43,.49],['c','r',.65,.71]];
+ let base='a';
+ for(const [de,para,a,b] of trocas){if(p>=b)base=para}
+ camada(base);
+ for(const [de,para,a,b] of trocas){if(p>a&&p<b){const t=faixa(a,b),x0=xs[0]-r,larg=xs[1]+r-x0;
+  cx.save();cx.beginPath();cx.rect(x0,0,larg*t,H);cx.clip();camada(para);cx.restore();
+  cx.save();cx.beginPath();lente(0);lente(1);cx.clip();cx.fillStyle='rgba(255,255,255,.85)';cx.fillRect(x0+larg*t-2,0,4,H);cx.restore()}}
+ // aro e fio da logo
+ const alfa=1-lim(g*2.2);
+ if(alfa>0){cx.save();cx.globalAlpha=alfa;const t=r0*.075;
+  cx.fillStyle='#fff';
+  for(let i=0;i<2;i++){cx.beginPath();cx.arc(xs[i],cy,r+t*.55,-1.5708,-1.5708+6.2832*entrada);cx.ellipse(xs[i],cy,r-t*.6,r-1,0,-1.5708+6.2832*entrada,-1.5708,true);cx.fill()}
+  const P=(x,y)=>[W/2+x*r0,cy+y*r0];
+  cx.strokeStyle='#fff';cx.lineWidth=Math.max(3,r0*.045);cx.lineCap='round';
+  const L=r0*9;cx.setLineDash([L*entrada,L]);
+  cx.beginPath();cx.moveTo(...P(-3.35,-.04));
+  [[-3.3,.2,-2.95,.2,-2.6,0],[-2.3,-.17,-2,-.08,-1.55,.24],[-1.05,.58,-.55,.42,0,.02],[.5,-.14,.82,.5,1.45,.43],[2.1,.34,2.4,-.25,2.9,-.2],[3.2,-.17,3.34,-.26,3.4,-.36]]
+   .forEach(c=>cx.bezierCurveTo(...P(c[0],c[1]),...P(c[2],c[3]),...P(c[4],c[5])));
+  cx.stroke();cx.setLineDash([]);
+  const estrela=(x,y,s)=>{const [a,b]=P(x,y);s*=r0*entrada;cx.beginPath();cx.moveTo(a,b-s);cx.quadraticCurveTo(a,b,a+s,b);cx.quadraticCurveTo(a,b,a,b+s);cx.quadraticCurveTo(a,b,a-s,b);cx.quadraticCurveTo(a,b,a,b-s);cx.fill()};
+  estrela(2.3,-.92,.17);estrela(2.1,-.7,.09);
+  cx.restore()}
+}
+const passos=[['.um',-1,.19],['.dois',.26,.43],['.tres',.49,.65],['.fim',.82,2]].map(([s,a,b])=>({el:$(s),a,b}));
+function textos(){for(const s of passos){const o=Math.min(s.a<0?1:lim((p-s.a)/.035),lim((s.b-p)/.035));const k=o.toFixed(2);
+ if(s.k!==k){s.k=k;s.el.style.opacity=k;s.el.style.visibility=o>0?'visible':'hidden';s.el.style.transform=`translateY(${(1-o)*18}px)`}}}
+function quadro(agora){
+ if(t0===null)t0=agora;
+ entrada=suave(lim((agora-t0)/1300));
+ p+=(alvo-p)*.14;if(Math.abs(alvo-p)<.0006)p=alvo;
+ const chave=p.toFixed(4)+entrada.toFixed(3);
+ if(chave!==ultimo){ultimo=chave;desenha();textos()}
+ if(p!==alvo||entrada<1)requestAnimationFrame(quadro);else rodando=false;
+}
+function pede(){if(!estatico&&!rodando){rodando=true;requestAnimationFrame(quadro)}}
+
+/* rolagem */
+const topo=$('#topo-site'),barra=$('.barra'),faixaEl=$('.faixa'),faixaImg=$('.faixa img');
+function rola(){
+ const hb=hero.getBoundingClientRect(),dentro=hb.bottom>70;
+ alvo=lim(-hb.top/(hero.offsetHeight-innerHeight||1));
+ topo.classList.toggle('solido',!dentro);
+ // na foto final, o topo ganha fundo laranja para o menu continuar legível
+ topo.classList.toggle('sobre-foto',!estatico&&dentro&&alvo>.74);
+ barra.classList.toggle('on',!dentro);
+ if(!estatico){const f=faixaEl.getBoundingClientRect();if(f.bottom>0&&f.top<innerHeight)faixaImg.style.transform=`translate3d(0,${(f.top/innerHeight)*-9}%,0)`}
+ pede();
+}
+addEventListener('scroll',rola,{passive:true});
+addEventListener('resize',()=>{if(!estatico){mede()}rola()});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('vis')),{threshold:.6});
+$$('.fio').forEach(f=>io.observe(f));
+if(!estatico)mede();
+rola();
+})();
+</script>
+</body>
+</html>
